@@ -1,0 +1,84 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+  
+    color: #8C9EFF;
+
+}
+
+.twoScreens{
+display: block;
+padding-bottom: 10px;
+
+}
+
+.btns{
+margin: 2px; 
+padding: 25px;   
+border-radius: 20px;
+width: 65px;
+height: 15px;
+background-color:#8C9EFF;
+
+
+}
+
+
+.twoScreens input{
+    
+    width: 285px;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+
+}
+
+
+.container{
+display: flex;
+flex-direction: column;
+align-items: center;
+padding-top:60px;
+padding-bottom: 15px;
+
+}
+
+.container-items{
+
+border: 3px solid black;
+border-radius: 15px;
+padding-top: 15px;
+padding-bottom: 15px;
+padding: 15px;
+background-color:#777d9b;
+color:white;
+
+
+}
+
+#copyright{
+display:flex;
+font-size: 11px;
+justify-content: center;
+padding-top: 5px;
+
+ }
+
+
+#heading{
+display: flex;
+margin-bottom: 3px;
+
+
+}
+
+#heading button{
+display: flex;
+margin-left: 220px;
+border-radius: 50%;
+padding: 3px;
+}

@@ -40,7 +40,7 @@ else if(msg=='-'){
     upperScreen.value=firstValue + msg + lowerScreen.value + "=";
     lowerScreen.value=Number(firstValue)-Number(lowerScreen.value);
 }
-else if(msg=='X'){
+else if(msg=='x'){
     upperScreen.value=firstValue + msg + lowerScreen.value + "=";
     lowerScreen.value=Number(firstValue)*Number(lowerScreen.value);
 }
